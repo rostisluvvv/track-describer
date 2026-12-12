@@ -1,6 +1,6 @@
 # track-describer
 
-[Русская версия](README.ru.md)
+[Русская версия](README_RU.md)
 
 An [Agent Skill](https://opencode.ai/docs/skills/) that tidies a messy music library for portable players. It fixes tags, embeds album covers into every track, merges albums that were split into parts, renames and sorts everything into a clean folder structure, and removes the leftovers. Whenever something is ambiguous, it asks you instead of guessing.
 
